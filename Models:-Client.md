@@ -43,7 +43,7 @@ enum DeviceState {
 ## GameInstanceState
 | Value | Enum | Description |
 | --- | --- | --- |
-| -1 | Enabled | Plugin is waiting for init data |
+| -1 | enabled | Plugin is waiting for init data |
 | 0 | notConnected | Plugin is not connected to teamspeak |
 | 1 | connected | Player is connected but not in the ingame channel |
 | 2 | ingame | Player is currently ingame |
