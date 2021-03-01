@@ -8,7 +8,7 @@
 | enableSignalStrength | `boolean` | `true` | `true` to enable signal strength, `false` to disable |
 | enableRadioSound | `boolean` | `true` | `true` to enable radio sounds, `false` to disable |
 | enableOverlay | `boolean` | `true` | `true` to enable NUI overlay, `false` to disable |
-| overlayLanguage | `string` | `en` | Language in which the NUI should be display. Valid values: `de` and `en` |
+| overlayLanguage | `string` | `en` | Language which the NUI should use. Valid values: `de` and `en` |
 | overlayAddress | `string` | `ts.yourserver.com` | Address for your teamspeak server |
 ## RadioType
 | Value | Enum | Description |
