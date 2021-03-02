@@ -6,8 +6,11 @@ Functions such as phone calls, radios, and megaphone are implemented, but are on
 ## Features
 ### Implemented
 - [X] Asynchronous programming (server-side)
+- [X] Support for dimensions & distance culling
 - [X] Voice muffling (based on room id)
 - [X] Voice muffling (based on vehicle)
 - [X] Radio with and without relaying
 - [X] Phone calls (2 persons only)
-- [ ] expanding Features
+- [X] Megaphone
+- [X] Built-In NUI overlay when plugin is disconnected (configurable)
+- [X] Client-side configuration file (disable muffling, signal strength, lip sync, animations, ...)
