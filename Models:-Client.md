@@ -16,7 +16,7 @@
 | 1 | none | Radio is disabled |
 | 2 | shortRange | Range: 3 KM |
 | 4 | longRange | Range: 8 KM |
-| 8 | distributed | Wired connection with unlimited range |
+| 8 | distributed | Wired connection with unlimited range. **Must** be used in combination with shortRange, longRange or ultraShortRange |
 | 16 | ultraShortRange | Range: 1.6 KM |
 ```js
 enum RadioType {
