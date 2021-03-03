@@ -10,3 +10,5 @@
 
 # Models	
  [Client](https://github.com/deluvas1911/saltychat-altv/wiki/Models:-Client)
+
+ [Server](https://github.com/deluvas1911/saltychat-altv/wiki/Models:-Server)
