@@ -1,7 +1,7 @@
 ## Config.js
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| radioRange | [RadioType](https://github.com/deluvas1911/saltychat-altv/wiki/Models:-Client#radiotype) | RadioType.longRange | Used range for radios. Can be combined with distributed |
+| radioRange | [RadioType](https://github.com/deluvas1911/saltychat-altv/wiki/Models:-Client#radiotype) | RadioType.longRange | Used range for radios. See [distributed radio](https://github.com/deluvas1911/saltychat-altv/wiki/Models:-Client#distributed-radio) for more information about the ranges. |
 | enableRadioAnimation | `boolean` | `true` | `true` to enable radio animation, `false` to disable |
 | enableLipSync | `boolean` | `true` | `true` to enable lip sync, `false` to disable |
 | enableMuffling | `boolean` | `true` | `true` to enable muffling, `false` to disable |
@@ -27,6 +27,17 @@ enum RadioType {
     ultraShortRange = 16
 }
 ```
+### Distributed radio
+Distributed radio can't be used as a standalone range. It must be combined with another range and requires at least 1 radio tower set in the config.\
+To use distributed radio with longRange, use this config entry:
+```js
+Config.radioRange = RadioType.longRange | RadioType.distributed;
+```
+If you only want longRange you can use this entry:
+```js
+Config.radioRange = RadioType.longRange;
+```
+![Image explaining distributed and direct radio](https://media.discordapp.net/attachments/814804144275324929/816788026998784100/image0.jpg?width=720&height=470)
 ## DeviceState
 | Value | Enum | Description |
 | --- | --- | --- |
