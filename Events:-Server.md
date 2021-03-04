@@ -19,11 +19,11 @@ alt.emit("SaltyChat:SetPlayerAlive", player, isAlive)
 ## SaltyChat:UpdateRadioTowers
 Updating the used radio towers
 ```js
-alt.emit("SaltyChat:UpdateRadioTowers", radioTowers)
+alt.emit("SaltyChat:UpdateRadioTowers", radioTowersStr)
 ```
 | Parameter | Type | Description |
 | --- | --- | --- |
-| radioTowers | `alt.Vector3[] / Vector3[]` | Array of the new radio towers |
+| radioTowers | `string` | JSON string of a `Vector3` array of the new radio towers |
 ## SaltyChat:JoinRadioChannel
 Enabling a radio channel for the given player
 ```js
