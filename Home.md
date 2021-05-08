@@ -14,4 +14,4 @@ Functions such as phone calls, radios, and megaphone are implemented, but are on
 - [X] Megaphone
 - [X] Built-In NUI overlay when plugin is disconnected (configurable)
 - [X] Client-side configuration file (disable muffling, signal strength, lip sync, animations, ...)
-- [X] Pre-compiled build with server-side config file
+- [X] Pre-compiled build with server-side & client-side config files
