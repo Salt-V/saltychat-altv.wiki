@@ -7,7 +7,7 @@
 | IngameChannelPassword | `string` | `CHANGEME` | Password for the ingame channel |
 | SwissChannels | `uint[]` | `[]` | Array with the swiss channels |
 | VoiceRanges | `float[]` | `[1f, 2f, 3f, 4f, 5f]` | Array with the available voice ranges. 2nd range is used as default |
-| RadioTowers | `Vector3[]` | `[]` | Array with the used radio towers |
+| RadioTowers | `RadioTower[]` | `[]` | Array with the used radio towers |
 | RequestTalkStates | `boolean` | `true` | `true` to enable talk states from the client, `false` to disable |
 | RequestRadioTrafficStates | `boolean` | `false` | `true` to enable radio traffic states from the client, `false` to disable |
 | MinimumPluginVersion | `string` | `2.2.2` | Minimum plugin version to connect to this server|
