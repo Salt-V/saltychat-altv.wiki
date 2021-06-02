@@ -13,3 +13,10 @@
 | MinimumPluginVersion | `string` | `2.2.2` | Minimum plugin version to connect to this server|
 | MegaphoneRange | `float` | `200f` | Range for the megaphone |
 | NamePattern | `string` | `{guid}` | Valid patterns: `{guid}` and `{serverid}` |
+## RadioTower
+| Value | Type | Default | Description |
+| --- | --- | --- | --- |
+| X | float | 0 | X of the radio tower |
+| Y | float | 0 | Y of the radio tower |
+| Z | float | 0 | Z of the radio tower |
+| Range | float | 8000 | Range of the radio tower |
