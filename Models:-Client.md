@@ -10,6 +10,7 @@
 | enableOverlay | `boolean` | `true` | `true` to enable NUI overlay, `false` to disable |
 | overlayLanguage | `string` | `en` | Language which the NUI should use. Valid values: `de` and `en` |
 | overlayAddress | `string` | `ts.yourserver.com` | Address for your teamspeak server |
+| automaticPlayerHealth | `boolean` | `true` | `true` to enable automatic health detection, `false` to disable |
 ## RadioType
 | Value | Enum | Description |
 | --- | --- | --- |
