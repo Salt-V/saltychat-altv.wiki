@@ -1,7 +1,7 @@
 ## Config.js
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| radioRange | [RadioType](https://github.com/deluvas1911/saltychat-altv/wiki/Models:-Client#radiotype) | RadioType.longRange | Used range for radios. See [distributed radio](https://github.com/deluvas1911/saltychat-altv/wiki/Models:-Client#distributed-radio) for more information about the ranges. |
+| radioRange | [RadioType](https://github.com/deluvas1911/saltychat-altv/wiki/Models:-Client#radiotype) | `RadioType.longRange` | Used range for radios. See [distributed radio](https://github.com/deluvas1911/saltychat-altv/wiki/Models:-Client#distributed-radio) for more information about the ranges. |
 | enableRadioAnimation | `boolean` | `true` | `true` to enable radio animation, `false` to disable |
 | enableLipSync | `boolean` | `true` | `true` to enable lip sync, `false` to disable |
 | enableMuffling | `boolean` | `true` | `true` to enable muffling, `false` to disable |
